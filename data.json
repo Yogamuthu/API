@@ -1,0 +1,72 @@
+[
+  {
+    "position": 1,
+    "project_id": "PRJ-001",
+    "project_name": "AI Chatbot Integration",
+    "start_date": "2025-01-15",
+    "end_date": "2025-06-30"
+  },
+  {
+    "position": 2,
+    "project_id": "PRJ-002",
+    "project_name": "E-Commerce Platform Redesign",
+    "start_date": "2025-02-01",
+    "end_date": "2025-08-15"
+  },
+  {
+    "position": 3,
+    "project_id": "PRJ-003",
+    "project_name": "Vehicle Tracking Dashboard",
+    "start_date": "2025-03-05",
+    "end_date": "2025-09-20"
+  },
+  {
+    "position": 4,
+    "project_id": "PRJ-004",
+    "project_name": "Real Estate Portal Upgrade",
+    "start_date": "2025-04-10",
+    "end_date": "2025-10-01"
+  },
+  {
+    "position": 5,
+    "project_id": "PRJ-005",
+    "project_name": "Employee Payroll Automation",
+    "start_date": "2025-05-01",
+    "end_date": "2025-11-15"
+  },
+  {
+    "position": 6,
+    "project_id": "PRJ-006",
+    "project_name": "IoT Sensor Data Collection",
+    "start_date": "2025-06-10",
+    "end_date": "2025-12-20"
+  },
+  {
+    "position": 7,
+    "project_id": "PRJ-007",
+    "project_name": "School Management System",
+    "start_date": "2025-01-10",
+    "end_date": "2025-06-10"
+  },
+  {
+    "position": 8,
+    "project_id": "PRJ-008",
+    "project_name": "Healthcare Record System",
+    "start_date": "2025-03-15",
+    "end_date": "2025-09-30"
+  },
+  {
+    "position": 9,
+    "project_id": "PRJ-009",
+    "project_name": "Travel Booking Portal",
+    "start_date": "2025-02-20",
+    "end_date": "2025-08-25"
+  },
+  {
+    "position": 10,
+    "project_id": "PRJ-010",
+    "project_name": "Inventory Tracking Application",
+    "start_date": "2025-04-05",
+    "end_date": "2025-10-20"
+  }
+]
